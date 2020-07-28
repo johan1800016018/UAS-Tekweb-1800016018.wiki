@@ -10,6 +10,7 @@ kali ini kita akan membuat sistem login yang backendnya diproses oleh RestApi Co
 ![image](https://user-images.githubusercontent.com/62320775/88699499-a16b7c00-d131-11ea-8ccf-dbd961ba0ba5.png)
 
 4. kita juga akan membuat UI untuk form Login, jalankan perintah **ng g c login** jika berhasil makan folder login akan berisi file berikut ini 
+
 ![image](https://user-images.githubusercontent.com/62320775/88700555-0ffd0980-d133-11ea-8611-dfbe55b2d103.png)
 
 5. selanjutnya kita akan membuat komponen detail alamat, **caranya ng g c detail-alamat** ini kan menghasilkan folder dan isinya seperti dibawah ini 
@@ -107,8 +108,14 @@ fungsi menambahkan data berhasil menambahkan data
 
 ![image](https://user-images.githubusercontent.com/62320775/88710143-6886d380-d140-11ea-8b10-cce4e12bb824.png).
 
-28. kemudian lakukan perobaan dengan login menggunakan user yang terdaftar di database .
-- mengunakan email tidak terdaftar 
+28. Detail Alamat
+
+![image](https://user-images.githubusercontent.com/62320775/88711076-cff15300-d141-11ea-9b9c-91603bc252e7.png)
+
+29. hapus data
+
+![image](https://user-images.githubusercontent.com/62320775/88711186-016a1e80-d142-11ea-8ffb-235dd7ef1b58.png)
+
 
 
 
